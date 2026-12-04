@@ -1,0 +1,12 @@
+// "A conta da reputação" na Cloudflare: só arquivos estáticos de site/, sem código de servidor, banco ou senha.
+// Endereço esperado: https://reputacao.tramontanaconsorcios.com.br
+// (o endereço também está escrito em site/index.html: tag canônica, cartão do link e dados estruturados)
+{
+  "name": "reputacao-tramontana",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page" // site/404.html para endereço que não existe
+  }
+}
