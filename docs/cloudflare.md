@@ -1,28 +1,18 @@
-# Ligar a página da reputação na Cloudflare (para a Dani)
+# A página da reputação na Cloudflare
 
-Endereço previsto: **https://reputacao.tramontanaconsorcios.com.br**
-(se for outro, avisar antes: o endereço está escrito dentro da página, na tag canônica, no cartão do link e nos dados estruturados)
+Endereço: **https://reputacao.tramontanaconsorcios.com.br**
+(o endereço também está escrito dentro da página: tag canônica, cartão do link e dados estruturados; se mudar, trocar lá)
 
-## 1. Criar o Worker a partir do repositório
-1. Cloudflare → **Workers & Pages** → **Create** → **Import a repository** (Workers).
-2. Conectar o GitHub e escolher o repositório `eduardobeilke/REPUTA-O-TRAMONTANA`
-   (se não aparecer, liberar o repositório no app da Cloudflare no GitHub).
-3. Configurar:
-   - Nome do projeto: `reputacao-tramontana`
-   - Branch de produção: `main`
-   - Build command: *(vazio)*
-   - Deploy command: `npx wrangler deploy`
-   - Pasta raiz: `/`
-4. Salvar e fazer o primeiro deploy. Não há banco, senha nem variável: é só arquivo.
+Já está ligada: este repositório (`tramontanaconsorcios/reputacao-tramontana`) publica sozinho na Cloudflare a cada
+mudança na `main`. Push na `main` só com o ok do Eduardo.
 
-## 2. Endereço
-Worker `reputacao-tramontana` → **Settings** → **Domains & Routes** → **Add** → **Custom domain** → `reputacao.tramontanaconsorcios.com.br`.
+O repositório pessoal `eduardobeilke/REPUTA-O-TRAMONTANA`, de onde esta cópia saiu em 04/12/2026, não publica mais.
 
-## 3. Conferir
+## Conferir depois de publicar
 | Endereço | Esperado |
 |---|---|
 | `/` | A página, com a balança na abertura |
-| `/og.jpg` | A imagem do cartão do link (a balança com o logo) |
+| `/capa.jpg` | A imagem do cartão do link (a abertura: título, balança e logo) |
 | `/qualquer-coisa` | Página "Esta página não existe." |
 
 No bloco "As cinco", o quadro à esquerda mostra o selo "Verificada por Reclame AQUI". Ele só aparece no endereço final;
